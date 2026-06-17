@@ -1,0 +1,10 @@
+.env
+venv/
+myenv/
+__pycache__/
+.pytest_cache/
+chroma_vectorstore/
+*.sqlite3
+*.db
+*.log
+.DS_Store
