@@ -116,13 +116,13 @@ Users can generate their own Gemini API key and run the application locally by f
 
 Live deployment is not available due to API cost and usage limitations. Example screenshots demonstrating the application are provided below.
 
-### Portal Interface & Document Registry
+
 ![Portal Interface & Document Registry](images/Screenshot%202026-06-17%20210047.png)
 
-### Semantic Query Response & Citations
+
 ![Semantic Query Response & Citations](images/Screenshot%202026-06-17%20210133.png)
 
-### Metrics Panel & Retrieval Log Audit
+
 ![Metrics Panel & Retrieval Log Audit](images/Screenshot%202026-06-17%20210144.png)
 
 ---
