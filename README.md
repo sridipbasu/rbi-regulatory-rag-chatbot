@@ -14,6 +14,9 @@ Traditional language models suffer from hallucinations and lack the temporal awa
 
 ---
 
+## NOTE
+This project demonstrates how Retrieval-Augmented Generation (RAG) can be applied to regulatory intelligence and compliance workflows. The system grounds responses in official RBI documents rather than relying solely on a foundation model's internal knowledge.
+
 ## Features
 
 * **Bilingual Document Ingestion:** Processes and indexes official RBI KYC directions and amendments.
